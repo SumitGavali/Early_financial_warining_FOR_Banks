@@ -1,0 +1,4 @@
+customer_id,risk_score,risk_tier,action_deadline,call_to_action
+35,0.7191170937310276,CRITICAL,2026-02-20,🔴 FIELD VISIT: Schedule within 48h
+59,0.7031761412779711,CRITICAL,2026-02-20,🔴 FIELD VISIT: Schedule within 48h
+93,0.7015675436741523,CRITICAL,2026-02-20,🔴 FIELD VISIT: Schedule within 48h

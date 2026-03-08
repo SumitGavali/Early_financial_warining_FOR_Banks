@@ -1,0 +1,277 @@
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+.section {
+    padding: 80px 0;
+}
+
+.hero-section {
+    padding: 140px 0 80px;
+    background: linear-gradient(135deg, #f8f6ff, #fff4ec);
+}
+
+.text-gradient {
+    background: linear-gradient(90deg, #8e2de2, #ff7a18);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.gradient-btn {
+    background: linear-gradient(90deg, #8e2de2, #ff7a18);
+    color: #fff;
+    border: none;
+}
+
+.gradient-btn:hover {
+    opacity: 0.9;
+}
+
+.stat-box {
+    background: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.metric-card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.gradient-bg {
+    background: linear-gradient(135deg, #8e2de2, #ff7a18);
+}
+
+.price-card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+.price-card.popular {
+    border: 2px solid #8e2de2;
+}
+
+.price-card ul {
+    list-style: none;
+    padding: 0;
+}
+
+.price-card ul li {
+    margin: 10px 0;
+}
+
+.price-card {
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.price-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+    border: 2px solid #8e2de2;
+}
+
+/* Middle card always highlighted */
+.price-card.popular {
+    border: 2px solid #8e2de2;
+    transform: scale(1.05);
+}
+
+.performance-section {
+    padding: 80px 0;
+    background: #fafafa;
+}
+
+/* KPI cards */
+.kpi-card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.kpi-card:hover {
+    transform: translateY(-6px);
+}
+
+.kpi-card h4,
+.kpi-card h3 {
+    font-weight: 700;
+}
+
+.kpi-card p {
+    color: #6b7280;
+    margin: 0;
+}
+
+.kpi-icon {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.kpi-card.gradient {
+    background: linear-gradient(135deg, #8e2de2, #ff7a18);
+    color: #0b0c0d;
+}
+
+/* INSIGHTS BOX */
+.insight-box {
+    background: #fff;
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.06);
+}
+
+.risk-item {
+    margin-bottom: 18px;
+}
+
+.risk-item span {
+    font-size: 14px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.progress {
+    height: 6px;
+    background: #e5e7eb;
+    border-radius: 10px;
+}
+
+.gradient-bar {
+    background: linear-gradient(135deg, #8e2de2, #ff7a18);
+    border-radius: 10px;
+}
+
+.insight-list {
+    list-style: none;
+    padding: 0;
+}
+
+.insight-list li {
+    margin-bottom: 12px;
+    color: #374151;
+}
+
+/* BUTTON */
+.outline-gradient {
+    border: 2px solid #8e2de2;
+    color: #8e2de2;
+    padding: 10px 22px;
+    border-radius: 10px;
+    background: transparent;
+}
+
+.outline-gradient:hover {
+    background: linear-gradient(135deg, #8e2de2, #ff7a18);
+    color: #fff;
+}
+
+
+.ewie-footer {
+    background: #0b1220;
+    padding: 60px 0 30px;
+    color: #cbd5e1;
+}
+
+.footer-logo {
+    width: 38px;
+    height: 38px;
+    background: linear-gradient(135deg, #8e2de2, #ff7a18);
+    color: #fff;
+    font-weight: 700;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-text {
+    font-size: 14px;
+    max-width: 320px;
+    color: #94a3b8;
+}
+
+.footer-title {
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #94a3b8;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #fff;
+}
+
+.footer-contact {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.footer-contact i {
+    margin-right: 8px;
+    color: #a855f7;
+}
+
+.footer-social i {
+    font-size: 18px;
+    margin-right: 12px;
+    cursor: pointer;
+    color: #94a3b8;
+    transition: 0.3s;
+}
+
+.footer-social i:hover {
+    color: #fff;
+}
+
+.footer-divider {
+    border-color: #1e293b;
+    margin: 30px 0 20px;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 13px;
+}
+
+.footer-bottom-links a {
+    margin-left: 15px;
+    text-decoration: none;
+    color: #94a3b8;
+}
+
+.footer-bottom-links a:hover {
+    color: #fff;
+}
+
+
+.footer {
+    background: #0f172a;
+    color: #cbd5e1;
+    padding: 30px 0;
+}

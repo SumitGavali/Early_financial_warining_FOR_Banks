@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EWIE – Early Warning Engine</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="navbar navbar-expand-lg fixed-top bg-white shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">EWIE</a>
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#results">Results</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+                <a class="btn gradient-btn ms-lg-3" href="#contact">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ================= HERO ================= -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <span class="badge badge-soft mb-3">Trusted by Financial Leaders</span>
+                    <h1 class="display-5 fw-bold">
+                        <span class="text-gradient">EWIE</span><br>Early Warning Engine
+                    </h1>
+                    <p class="text-muted mt-3">
+                        We detected <strong>₹643 Cr risk</strong> in <strong>51,336 customers</strong>.<br>
+                        What’s hiding in your portfolio?
+
+                    </p>
+
+                    <div class="d-flex gap-3 mt-4">
+                        <div class="stat-box">
+                            <h4 class="text-success">98.3%</h4>
+                            <small>Accuracy</small>
+                        </div>
+                        <div class="stat-box">
+                            <h4 class="text-warning">25.1%</h4>
+                            <small>Risk Detected</small>
+                        </div>
+                        <div class="stat-box">
+                            <h4 class="text-primary">51K+</h4>
+                            <small>Analyzed</small>
+                        </div>
+                    </div>
+                    <br>
+                    <strong>Free Risk Audit for NBFCs:</strong> Know which customers will <strong>default </strong>
+                    next month"!
+
+                </div>
+
+                <div class="col-lg-6 mt-5 mt-lg-0">
+                    <div>
+                        <input type="file" id="csvFile" accept=".csv" class="form-control mb-3">
+                    </div>
+                    <button class="btn gradient-btn w-100" onclick="analyzeCSV()">Analyze File</button>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= PRICING ================= -->
+
+    <section class="performance-section" id="results">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Proven Performance</h2>
+                <p class="text-muted">
+                    Built on real data. Validated by financial institutions.
+                </p>
+            </div>
+
+            <!-- KPI CARDS -->
+            <div class="row g-4 mb-5">
+                <div class="col-md-3">
+                    <div class="kpi-card">
+                        <div class="kpi-icon purple">🎯</div>
+                        <b>
+                            <h4>51,336</h4>
+                        </b>
+                        <p>Total Customers Analyzed</p>
+
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="kpi-card">
+                        <div class="kpi-icon orange">📈</div>
+                        <b>
+                            <h4>25.1%</h4>
+                        </b>
+                        <p>Risk Detected</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="kpi-card">
+                        <div class="kpi-icon green">📊</div>
+                        <b>
+                            <h4>98.3%</h4>
+                        </b>
+                        <p>ROC-AUC Accuracy</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="kpi-card gradient">
+                        <div class="kpi-icon white">💰</div>
+                        <b>
+                            <h3>₹ 643 Cr</h3>
+                        </b>
+                        <style>
+                            .kpi-card.gradient p {
+                                color: #fff;
+                            }
+                        </style>
+                        <p>Total Risk Identified</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- INSIGHTS -->
+            <div class="insight-box">
+                <div class="row align-items-center">
+
+                    <!-- LEFT -->
+                    <div class="col-md-6">
+                        </b>
+                        <h5 class="mb-4">Top Risk Factors</h5>
+
+                        <div class="risk-item">
+                            <span><strong>Credit Score</strong></span><span><strong>48%</strong></span>
+                            <div class="progress">
+                                <div class="progress-bar gradient-bar" style="width:48%"></div>
+                            </div>
+                        </div>
+
+                        <div class="risk-item">
+                            <span><strong>Recent Enquiries</strong></span><span><strong>8.7%</strong></span>
+                            <div class="progress">
+                                <div class="progress-bar gradient-bar" style="width:8.7%"></div>
+                            </div>
+                        </div>
+
+                        <div class="risk-item">
+                            <span><strong>6-month Activity</strong></span><span><strong>4.5%</strong></span>
+                            <div class="progress">
+                                <div class="progress-bar gradient-bar" style="width:4.5%"></div>
+                            </div>
+                        </div>
+
+                        <div class="risk-item">
+                            <span><strong>Loan Repayment History</strong></span><span><strong>3.8%</strong></span>
+                            <div class="progress">
+                                <div class="progress-bar gradient-bar" style="width:3.8%"></div>
+                            </div>
+                        </div>
+
+                        <div class="risk-item">
+                            <span><strong>Debt-to-Income Ratio</strong></span><span><strong>3.2%</strong></span>
+                            <div class="progress">
+                                <div class="progress-bar gradient-bar" style="width:3.2%"></div>
+                            </div>
+                        </div>
+                        </b>
+                    </div>
+
+                    <!-- RIGHT -->
+                    <div class="col-md-6">
+                        <h5 class="mb-4">Key Insights</h5>
+
+                        <ul class="insight-list">
+                            <b>
+                                <li>✔ Early detection 3-6 months before default</li>
+                            </b>
+                            <b>
+                                <li>✔ Clear Low / Medium / High risk segmentation</li>
+                            </b>
+                            <b>
+                                <li>✔ Continuous real-time monitoring</li>
+                            </b>
+                            <b>
+                                <li>✔ Actionable insights for risk mitigation</li>
+                            </b>
+                        </ul>
+
+                        <button class="btn outline-gradient mt-3">
+                            <b> ⬇ Download Sample Report </b>
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="section bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-6">
+                    <div class="card shadow p-4">
+                        <h4 class="fw-bold mb-3">Get In Touch</h4>
+                        <input class="form-control mb-3" placeholder="Full Name">
+                        <input class="form-control mb-3" placeholder="Company Name">
+                        <input class="form-control mb-3" placeholder="Email">
+                        <input class="form-control mb-3" placeholder="Phone">
+                        <textarea class="form-control mb-3" placeholder="Message"></textarea>
+                        <button class="btn gradient-btn w-100">Send Message</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="pricing" class="section">
+        <div class="container text-center">
+            <h2 class="fw-bold mb-4">Transparent Pricing coming soon.....</h2>
+            <p class="text-muted mb-5">Start with a 14-day risk-free pilot.</p>
+
+        </div>
+    </section>
+    <!-- ================= FOOTER ================= -->
+    <footer class="ewie-footer">
+        <div class="container">
+            <div class="row gy-4">
+
+                <!-- Brand -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer-brand">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="footer-logo">EW</div>
+                            <h5 class="mb-0 ms-2 text-white">EWIE</h5>
+                        </div>
+                        <p class="footer-text">
+                            Early Warning Engine for financial institutions.
+                            Detect portfolio risks before they become losses.
+                        </p>
+
+                        <div class="footer-social">
+                            <a href="https://www.linkedin.com/in/sumit-gavali-99bbb7337/" target="_blank">
+                                <i class="bi bi-linkedin"></i>
+                            </a>
+                            <i class="bi bi-twitter"></i>
+                            <i class="bi bi-github"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-lg-4 col-md-6">
+                    <h6 class="footer-title">Quick Links</h6>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#results">Results</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div class="col-lg-4 col-md-6">
+                    <h6 class="footer-title">Contact</h6>
+                    <p class="footer-contact">
+                        <i class="bi bi-envelope"></i> sumitrg0007@gmail.com
+                    </p>
+                    <p class="footer-contact">
+                        <i class="bi bi-telephone"></i> +91 8261968994
+                    </p>
+                </div>
+
+            </div>
+
+            <hr class="footer-divider">
+
+            <!-- Bottom -->
+            <div class="footer-bottom">
+                <p>© 2026 EWIE. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/static/script.js"></script>
+</body>
+
+</html>

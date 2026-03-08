@@ -1,0 +1,4 @@
+Customer_ID,Risk_Score,Risk_Level,Action_Required,Suggested_Action,Deadline
+CUST_00035,0.719,CRITICAL,Immediate Contact within 3 days,"Call customer, discuss restructuring",2026-02-19
+CUST_00059,0.703,CRITICAL,Immediate Contact within 3 days,"Call customer, discuss restructuring",2026-02-19
+CUST_00093,0.702,CRITICAL,Immediate Contact within 3 days,"Call customer, discuss restructuring",2026-02-19
